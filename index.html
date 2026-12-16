@@ -2089,7 +2089,7 @@
       var EDITIONS = {
         healthcare: {
           img: "assets/img/upcoming-events/hall-healthcare.jpg",
-          hall: "Hall A · Co-Located Summit",
+          hall: "Hall B · Co-Located Summit",
           date: "2–3 June 2027 · Dubai, UAE",
           title: "World AI Show – Healthcare & Diagnostics",
           thesis: "Where healthcare AI gets approved, reimbursed and bought",
@@ -2105,7 +2105,7 @@
         },
         sovereign: {
           img: "assets/img/upcoming-events/hall-sovereign.jpg",
-          hall: "Hall B · Co-Located Summit",
+          hall: "Hall A · Co-Located Summit",
           date: "2–3 June 2027 · Dubai, UAE",
           title: "World AI Show – Sovereign AI & Cloud",
           thesis: "From national AI ambition to sovereign, operational capability",
@@ -2121,7 +2121,7 @@
         }
       };
 
-      var EDITION_KEYS = ["healthcare", "sovereign"];
+      var EDITION_KEYS = ["sovereign", "healthcare"];
 
       function renderEdition() {
         var mount = document.getElementById("editionStageMount");
@@ -2141,7 +2141,7 @@
               "</div>" +
               '<div class="exo-drawer">' +
                 "<div>" +
-                  '<div class="exo-meta-row"><span class="exo-date">' + ed.date + '</span></div>' +
+                  '<div class="exo-meta-row"><span class="exo-date">' + ed.hall + '</span></div>' +
                   '<h3 class="exo-title">' + ed.title.replace(" \u2013 ", " \u2013<br />") + "</h3>" +
                   '<div class="exo-thesis">' + ed.thesis + "</div>" +
                   '<p class="exo-desc">' + ed.desc + "</p>" +
