@@ -1701,9 +1701,88 @@
     .exo-card .exo-media { flex: 0 0 auto; height: 240px; min-height: 0; }
     .exo-card .exo-drawer { flex: 1 1 auto; }
     @media (max-width: 991px) { .exo-stage { grid-template-columns: 1fr; } }
+    .hamburger-btn, .mobile-drawer { display: none !important; }
+    .logo-nav { height: 52px; width: auto; }
+    @media (max-width: 991px) { .nav-cta-group { display: flex !important; } }
+    /* Hero video background */
+    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+    .hero-video-scrim { position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        linear-gradient(92deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.80) 42%, rgba(8, 18, 30, 0.50) 70%, rgba(8, 18, 30, 0.30) 100%),
+        linear-gradient(180deg, rgba(8, 18, 30, 0.45) 0%, rgba(8, 18, 30, 0) 22%, rgba(8, 18, 30, 0) 78%, rgba(8, 18, 30, 0.70) 100%); }
+    .hero-orbital-canvas { z-index: 1; }
+    #hero .container { position: relative; z-index: 2; }
+    @media (prefers-reduced-motion: reduce) { .hero-video { display: none; } }
+    /* HubSpot form: dark form system (Brand Book V1.0 section 5D) */
+    .hs-form-wrap { margin-top: 28px; padding-top: 28px; border-top: 1px solid rgba(204, 225, 241, 0.22); }
+    .hs-form-wrap form { max-width: 100%; font-family: var(--font-body); }
+    .hs-form-wrap fieldset { max-width: 100% !important; }
+    .hs-form-wrap .hs-form-field { margin-bottom: 18px; }
+    .hs-form-wrap label, .hs-form-wrap legend { display: block; margin-bottom: 8px; font-family: var(--font-body); font-size: 13.5px; font-weight: 600; color: #E2E8F0; }
+    .hs-form-wrap .hs-form-required { color: #F15928; }
+    .hs-form-wrap .hs-input:not([type="checkbox"]):not([type="radio"]) {
+      width: 100% !important; min-height: 48px; padding: 12px 16px; border-radius: 6px; font-family: var(--font-body); font-size: 14.5px;
+      color: #FFFFFF; background: rgba(0, 42, 74, 0.45); border: 1px solid rgba(204, 225, 241, 0.22); box-sizing: border-box;
+    }
+    .hs-form-wrap textarea.hs-input { min-height: 110px; }
+    .hs-form-wrap .hs-input:focus { outline: none; background: rgba(0, 63, 110, 0.55); border-color: #009EAD; box-shadow: 0 0 0 1px #009EAD; }
+    .hs-form-wrap .hs-input::placeholder { color: rgba(203, 213, 225, 0.45); }
+    .hs-form-wrap select.hs-input option { background: #08121E; color: #FFFFFF; }
+    .hs-form-wrap input[type="checkbox"], .hs-form-wrap input[type="radio"] { width: 17px; height: 17px; accent-color: #009EAD; margin-right: 8px; }
+    .hs-form-wrap .inputs-list { list-style: none; margin: 0; padding: 0; }
+    .hs-form-wrap .inputs-list label { font-weight: 500; color: #D4DCE8; display: flex; align-items: center; }
+    .hs-form-wrap .hs-error-msgs { list-style: none; margin: 6px 0 0; padding: 0; }
+    .hs-form-wrap .hs-error-msg { color: #F79B7E; font-size: 12.5px; font-weight: 500; }
+    .hs-form-wrap .legal-consent-container, .hs-form-wrap .hs-richtext { color: #99C3E3; font-size: 12.5px; line-height: 1.6; }
+    .hs-form-wrap .legal-consent-container a, .hs-form-wrap .hs-richtext a { color: #33B1BD; text-decoration: underline; }
+    .hs-form-wrap .hs-button, .hs-form-wrap input[type="submit"] {
+      min-height: 50px; padding: 13px 36px; border: 0; border-radius: 4px; background: #F15928; color: #FFFFFF; cursor: pointer;
+      font-family: var(--font-body); font-size: 15px; font-weight: 700; box-shadow: 0 12px 28px rgba(241, 89, 40, 0.28); transition: background-color 0.2s ease;
+    }
+    .hs-form-wrap .hs-button:hover, .hs-form-wrap input[type="submit"]:hover { background: #C14720; }
+    .hs-form-wrap .submitted-message { color: #FFFFFF; font-size: 16px; }
+    @media (min-width: 640px) { .hs-form-wrap .form-columns-2 { display: flex; gap: 20px; } .hs-form-wrap .form-columns-2 .hs-form-field { flex: 1 1 0; width: 50% !important; float: none !important; } .hs-form-wrap .form-columns-2 .input { margin-right: 0 !important; } }
+    /* Header removed; hero content centred */
+    #hero { padding: 96px 0 84px; text-align: center; }
+    #hero .hero-content { margin: 0 auto; max-width: 900px; display: flex; flex-direction: column; align-items: center; }
+    #hero .logo-hero { margin: 0 auto 32px; }
+    #hero .hero-eyebrow { justify-content: center; }
+    #hero .hero-actions { justify-content: center; }
+    @media (max-width: 640px) { #hero { padding: 72px 0 56px; } }    /* Hero: heading hidden visually (kept for SEO/screen readers); tagline white */
+    #hero .hero-title { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    #hero .hero-subline, #hero .hero-subline .sig-text { color: #FFFFFF; }
+    #hero .hero-subline { margin-bottom: 32px; }    .section-lead, #about .section-lead, #why-sponsor .sp-head .section-lead { max-width: none; width: 100%; }
+    .exo-title-2l .exo-dot { display: none; }
+    .exo-title-2l .sig-text { display: inline-block; }
+    .exo-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 16px; }
+    .exo-metric-val { font-size: 19px; white-space: nowrap; }
+    .exo-metric-lbl { font-size: 12px; line-height: 1.35; }
+    @media (max-width: 640px) { .exo-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .exo-title { white-space: normal; min-height: 2.4em; }
+    @media (min-width: 641px) and (max-width: 1199px) { .exo-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    /* Footer (modern layout) */
+    #footer.wais-modern-footer { padding: 72px 0 28px; background: #08121E; border-top: 1px solid rgba(0, 158, 173, 0.35); color: #99C3E3; }
+    .footer-main { display: grid; grid-template-columns: 1.5fr 1fr 0.8fr 1.2fr; gap: 40px; padding-bottom: 40px; }
+    .footer-logo-link { display: inline-block; margin-bottom: 16px; }
+    .footer-logo { height: 80px; width: auto; }
+    .footer-brand-desc { margin: 0 0 20px; max-width: 46ch; font-size: 14px; line-height: 1.65; color: #99C3E3; }
+    .footer-social-links { list-style: none; display: flex; gap: 10px; margin: 0; padding: 0; }
+    .footer-social-btn { width: 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: rgba(0, 42, 74, 0.45); border: 1px solid rgba(102, 165, 212, 0.40); color: #FFFFFF; font-size: 16px; transition: background-color 0.2s ease, border-color 0.2s ease; }
+    .footer-social-btn:hover { background: #0069B8; border-color: #0069B8; }
+    .footer-col-title { margin-bottom: 14px; font-family: var(--font-body); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #FFFFFF; }
+    .footer-links-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 14px; }
+    .footer-links-list a { color: #99C3E3; transition: color 0.2s ease; word-break: break-word; }
+    .footer-links-list a:hover, .footer-links-list a:focus-visible { color: #33B1BD; }
+    .footer-bottom-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.25); font-size: 13px; color: #66A5D4; }
+    .footer-bottom-bar a { color: #99C3E3; }
+    .footer-bottom-bar a:hover { color: #33B1BD; }
+    .footer-bottom-links { display: flex; gap: 18px; }
+    @media (max-width: 991px) { .footer-main { grid-template-columns: 1fr 1fr; gap: 32px; } .footer-brand { grid-column: 1 / -1; } }
+    @media (max-width: 575px) { .footer-main { grid-template-columns: 1fr; } .footer-bottom-bar { flex-direction: column; } }    #editions .exo-head { justify-content: center; text-align: center; }
+    #editions .exo-head .section-title { text-align: center; }
     .logo-img { display: block; height: auto; max-width: 100%; }
     .logo-nav { height: 50px; width: auto; }
-    .logo-footer { height: 84px; width: auto; }
+
     .logo-hero { width: min(460px, 100%); height: auto; margin: 0 0 32px; }
     @media (max-width: 640px) { .logo-nav { height: 40px; } .logo-footer { height: 68px; } }
   </style>
@@ -1717,42 +1796,14 @@
   <!-- ========================================================================
        0. FLOATING NAVBAR (#navbar-top — Dark Glass Pill)
        ======================================================================== -->
-  <header id="navbar-top">
-    <nav class="nav-pill" aria-label="Primary Navigation">
-      <a href="#hero" class="brand-lockup" data-scroll="hero">
-        <img class="logo-img logo-nav" src="assets/img/wais-uae-logo.png" alt="World AI Show: UAE, Co-located Sovereign AI &amp; Cloud and Healthcare &amp; Diagnostics, 51st Global Edition" width="3113" height="890" />
-      </a>
-
-      <ul class="nav-links" id="desktopNav">
-        <li><a href="#about" data-scroll="about">Overview</a></li>
-        <li><a href="#editions" data-scroll="editions">Co-Located Summits</a></li>
-        <li><a href="#why-sponsor" data-scroll="why-sponsor">Why Sponsor</a></li>
-      </ul>
-
-      <div class="nav-cta-group">
-        <a href="#register" class="btn btn-primary" data-scroll="register" data-open-form="Sponsorship / Exhibition Enquiry">Enquire Now</a>
-      </div>
-
-      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
-        <i class="fa fa-bars" id="hamburgerIcon"></i>
-      </button>
-    </nav>
-
-    <div class="mobile-drawer" id="mobileDrawer">
-      <ul>
-        <li><a href="#about" data-scroll="about">Overview</a></li>
-        <li><a href="#editions" data-scroll="editions">Co-Located Summits</a></li>
-        <li><a href="#why-sponsor" data-scroll="why-sponsor">Why Sponsor</a></li>
-      </ul>
-      <a href="#register" class="btn btn-primary" style="width:100%;" data-scroll="register" data-open-form="Sponsorship / Exhibition Enquiry">Enquire Now</a>
-    </div>
-  </header>
 
   <main>
     <!-- ======================================================================
          1. HERO (#hero — Dark #08121E)
          ====================================================================== -->
     <section id="hero" class="theme-dark">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.jpg" aria-hidden="true"><source src="assets/video/hero-bg.mp4" type="video/mp4" /></video>
+      <div class="hero-video-scrim"></div>
       <div class="hero-orbital-canvas">
         <div class="hero-ring"></div>
       </div>
@@ -1761,12 +1812,12 @@
           <img class="logo-img logo-hero" src="assets/img/wais-uae-logo.png" alt="World AI Show: UAE, Co-located Sovereign AI &amp; Cloud and Healthcare &amp; Diagnostics, 51st Global Edition" width="3113" height="890" />
           <div class="hero-eyebrow">
             <span class="pulse-dot"></span>
-            2–3 JUNE 2027 · DUBAI, UAE · ORGANISED BY TRESCON
+            2–3 JUNE 2027 · DUBAI, UAE
           </div>
 
           <h1 class="hero-title">World AI Show: UAE</h1>
           <div class="hero-subline">
-            <span class="sig-text">One Venue. Two Executive Summits. Four Buying Rooms.</span>
+            <span class="sig-text">One Venue. Two Executive Summits.<br />Four Buying Rooms.</span>
           </div>
 
           <div class="hero-actions">
@@ -1786,7 +1837,6 @@
          ====================================================================== -->
     <section id="about" class="theme-white">
       <div class="container">
-        <span class="eyebrow">The Power Behind the UAE Convening</span>
         <h2 class="section-title">Where National &amp; Clinical AI <span class="sig-text">Become Operational Reality</span></h2>
         <p class="section-lead">
           World AI Show: UAE brings together 600+ vetted decision-makers across two parallel halls in one Dubai venue—targeting a 75–80% buyer ratio in Healthcare &amp; Diagnostics and a 65–70% institutional buyer ratio in Sovereign AI &amp; Cloud, with every eligible sponsor matched in advance to named buyers.
@@ -1829,11 +1879,7 @@
       <div class="container">
         <div class="exo-head">
           <div>
-            <span class="eyebrow">Co-Located Parallel Summits · Separate Halls, Same Venue</span>
-            <h2 class="section-title">Two Dedicated <span class="sig-text">Executive Rooms</span></h2>
-            <p class="section-lead">
-              Select a co-located summit below to explore its mandate, two-day buyer structure, and room composition.
-            </p>
+            <h2 class="section-title exo-title-2l">Co-Located Parallel Summits<span class="exo-dot"> · </span><br /><span class="sig-text">Separate Halls, Same Venue</span></h2>
           </div></div>
 
         <div id="editionStageMount"></div>
@@ -1890,66 +1936,9 @@
               <p style="color:#CBD5E1; margin:0; font-size:15px;">
                 Select an enquiry pathway below to request the Commercial Prospectus, apply for a complimentary buyer Delegate Pass, or enquire about the Cross-Event Bundle.
               </p>
-            </div>
+            </div></div>
 
-            <div class="dock-buttons">
-              <button type="button" class="dock-btn" data-enquiry="Sponsorship / Exhibition Enquiry">Sponsorship / Exhibition</button>
-              <button type="button" class="dock-btn" data-enquiry="Complimentary Delegate Pass Application">Delegate Pass</button>
-              <button type="button" class="dock-btn" data-enquiry="Cross-Event Bundle Enquiry">Cross-Event Bundle</button>
-            </div>
-          </div>
-
-          <div class="collapsible-form" id="collapsibleForm">
-            <form id="enquiryForm" novalidate>
-              <div class="form-grid">
-                <div class="form-field">
-                  <label for="enqType">Enquiry Type</label>
-                  <input type="text" id="enqType" name="enqType" value="Sponsorship / Exhibition Enquiry" readonly />
-                </div>
-
-                <div class="form-field">
-                  <label for="hallSelect">Summit Interest</label>
-                  <select id="hallSelect" name="hallSelect">
-                    <option value="Both Co-Located Summits (Healthcare + Sovereign AI)">Both Co-Located Summits (Healthcare + Sovereign AI)</option>
-                    <option value="World AI Show – Healthcare & Diagnostics (Hall A)">Hall A: World AI Show – Healthcare &amp; Diagnostics</option>
-                    <option value="World AI Show – Sovereign AI & Cloud (Hall B)">Hall B: World AI Show – Sovereign AI &amp; Cloud</option>
-                  </select>
-                </div>
-
-                <div class="form-field">
-                  <label for="fullName">Full Name *</label>
-                  <input type="text" id="fullName" name="fullName" placeholder="Your Full Name" required />
-                </div>
-
-                <div class="form-field">
-                  <label for="jobTitle">Job Title *</label>
-                  <input type="text" id="jobTitle" name="jobTitle" placeholder="e.g. CIO / CMO / VP Sales" required />
-                </div>
-
-                <div class="form-field">
-                  <label for="organisation">Organisation *</label>
-                  <input type="text" id="organisation" name="organisation" placeholder="Company or Institution Name" required />
-                </div>
-
-                <div class="form-field">
-                  <label for="workEmail">Work Email *</label>
-                  <input type="email" id="workEmail" name="workEmail" placeholder="name@organisation.ae" required />
-                </div>
-
-                <div class="form-field full">
-                  <label for="message">Notes / Objectives</label>
-                  <textarea id="message" name="message" rows="2" placeholder="Share your mandate, solution focus, or requested report..."></textarea>
-                </div>
-
-                <div class="form-field full">
-                  <button type="submit" class="btn btn-primary" style="width:max-content;">
-                    Submit Enquiry <i class="fa fa-paper-plane"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="form-status" id="formStatus" role="status"></div>
-            </form>
-          </div>
+          <div class="hs-form-wrap" id="hubspotForm"></div>
         </div>
       </div>
     </section>
@@ -2005,55 +1994,70 @@
   <!-- ========================================================================
        10. FOOTER (#footer — Dark #08121E)
        ======================================================================== -->
-  <footer id="footer">
+  <footer class="wais-modern-footer" id="footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
-            <img class="logo-img logo-footer" src="assets/img/wais-uae-logo.png" alt="World AI Show: UAE, 51st Global Edition" width="3113" height="890" />
-          </div>
-          <p style="font-size:13.5px; margin:0;">
-            Two co-located executive summits in Dubai on 2–3 June 2027: World AI Show – Healthcare &amp; Diagnostics and World AI Show – Sovereign AI &amp; Cloud.
+      <div class="footer-main">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#hero" data-scroll="hero" class="footer-logo-link">
+            <img src="assets/img/wais-uae-logo.png" alt="World AI Show: UAE" class="logo-img footer-logo" width="3113" height="890" />
+          </a>
+          <p class="footer-brand-desc">
+            The world's longest-running AI conference series, uniting 52,000+ C-level decision-makers, government leaders, and technology pioneers across 48 global editions.
           </p>
-          <div class="socials">
-            <a href="https://x.com/WorldAIShow" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa fa-twitter"></i></a>
-            <a href="https://www.linkedin.com/showcase/world-ai-show" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
-            <a href="https://www.youtube.com/@WorldAIShow" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
-            <a href="https://t.me/worldaishow" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa fa-paper-plane"></i></a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h4>Co-Located Summits</h4>
-          <ul>
-            <li><a href="#editions" data-scroll="editions" data-select-ed="healthcare">Healthcare &amp; Diagnostics</a></li>
-            <li><a href="#editions" data-scroll="editions" data-select-ed="sovereign">Sovereign AI &amp; Cloud</a></li>
+          <ul class="footer-social-links">
+            <li><a href="https://twitter.com/WorldAIShow" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Twitter / X" aria-label="Twitter / X"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/showcase/world-ai-show/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="LinkedIn" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UCrJB-EsWzCNPk34FO_N8Qew/videos" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="YouTube" aria-label="YouTube"><i class="fa fa-youtube"></i></a></li>
+            <li><a href="https://t.me/worldaishow" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Telegram" aria-label="Telegram"><i class="fa fa-telegram"></i></a></li>
           </ul>
         </div>
 
+        <!-- Editions Column -->
         <div class="footer-col">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#about" data-scroll="about">Overview</a></li>
+          <div class="footer-col-title">Editions</div>
+          <ul class="footer-links-list">
+            <li><a href="https://worldaishow.com/philippines/" target="_blank" rel="noopener noreferrer">Philippines Edition</a></li>
+            <li><a href="https://worldaishow.com/indonesia/" target="_blank" rel="noopener noreferrer">Indonesia Edition</a></li>
+            <li><a href="https://worldaishow.com/malaysia/" target="_blank" rel="noopener noreferrer">Malaysia Edition</a></li>
+            <li><a href="https://tresconglobal.com" target="_blank" rel="noopener noreferrer">Trescon Global Events</a></li>
+          </ul>
+        </div>
+
+        <!-- Navigation Column -->
+        <div class="footer-col">
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links-list">
+            <li><a href="#about" data-scroll="about">Series Impact</a></li>
+            <li><a href="#editions" data-scroll="editions">Happenings</a></li>
             <li><a href="#why-sponsor" data-scroll="why-sponsor">Why Sponsor</a></li>
-            <li><a href="#register" data-scroll="register" data-open-form="Complimentary Delegate Pass Application">Delegate Pass</a></li>
           </ul>
         </div>
 
+        <!-- Organizer Column -->
         <div class="footer-col">
-          <h4>Organiser</h4>
-          <ul>
+          <div class="footer-col-title">Organizer</div>
+          <ul class="footer-links-list">
+            <li><a href="https://tresconglobal.com/" target="_blank" rel="noopener noreferrer">About Trescon</a></li>
+            <li><a href="https://worldaishow.com/blogs/" target="_blank" rel="noopener noreferrer">News</a></li>
             <li><a href="mailto:wais@tresconglobal.com">wais@tresconglobal.com</a></li>
-            <li><a href="https://tresconglobal.com/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
-            <li><a href="https://tresconglobal.com/cookie-policy" target="_blank" rel="noopener noreferrer">Cookie Policy</a></li>
-            <li><a href="https://tresconglobal.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a></li>
+            <li><a href="https://tresconglobal.com/cookie-policy/" target="_blank" rel="noopener noreferrer">Cookie Policy</a></li>
+            <li><a href="https://tresconglobal.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+            <li><a href="https://tresconglobal.com/general-terms-conditions/" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <span>Event by Trescon · Subject to Dubai DET e-Permit approval.</span>
-        <span>© 2026–2027 Trescon. All rights reserved.</span>
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          © 2026 <a href="https://www.tresconglobal.com/" target="_blank" rel="noopener noreferrer">Trescon</a>. All rights reserved. World AI Show series.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="https://tresconglobal.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy</a>
+          <a href="https://tresconglobal.com/cookie-policy/" target="_blank" rel="noopener noreferrer">Cookies</a>
+          <a href="https://tresconglobal.com/general-terms-conditions/" target="_blank" rel="noopener noreferrer">Terms</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -2066,6 +2070,15 @@
     <i class="fa fa-chevron-up"></i>
   </button>
 
+  <script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/embed/v2.js"></script>
+  <script>
+    hbspt.forms.create({
+      portalId: "2953901",
+      formId: "14c69176-ad7c-428e-8752-62ef21df1658",
+      region: "na1",
+      target: "#hubspotForm"
+    });
+  </script>
   <script>
     (function () {
       "use strict";
@@ -2075,7 +2088,7 @@
          ---------------------------------------------------------------------- */
       var EDITIONS = {
         healthcare: {
-          img: "assets/img/upcoming-events/dubai-healthcare-skyline.jpg",
+          img: "assets/img/upcoming-events/hall-healthcare.jpg",
           hall: "Hall A · Co-Located Summit",
           date: "2–3 June 2027 · Dubai, UAE",
           title: "World AI Show – Healthcare & Diagnostics",
@@ -2087,11 +2100,11 @@
             { val: "300+", lbl: "Decision-Makers" },
             { val: "75–80%", lbl: "Target Buyers" },
             { val: "5 Pillars", lbl: "Content Architecture" },
-            { val: "8 Tables", lbl: "Closed-Door Roundtables" }
+            { val: "8", lbl: "Closed-Door Roundtables" }
           ]
         },
         sovereign: {
-          img: "assets/img/upcoming-events/dubai-bfsi-skyline.jpg",
+          img: "assets/img/upcoming-events/hall-sovereign.jpg",
           hall: "Hall B · Co-Located Summit",
           date: "2–3 June 2027 · Dubai, UAE",
           title: "World AI Show – Sovereign AI & Cloud",
@@ -2103,7 +2116,7 @@
             { val: "300+", lbl: "Decision-Makers" },
             { val: "65–70%", lbl: "Institutional Buyers" },
             { val: "6 Pillars", lbl: "Sovereign Stack" },
-            { val: "8 Tables", lbl: "Closed-Door Roundtables" }
+            { val: "8", lbl: "Closed-Door Roundtables" }
           ]
         }
       };
@@ -2128,11 +2141,10 @@
               "</div>" +
               '<div class="exo-drawer">' +
                 "<div>" +
-                  '<div class="exo-meta-row"><span class="exo-date">' + ed.date + '</span><span class="exo-region">' + ed.hall + "</span></div>" +
-                  '<h3 class="exo-title">' + ed.title + "</h3>" +
+                  '<div class="exo-meta-row"><span class="exo-date">' + ed.date + '</span></div>' +
+                  '<h3 class="exo-title">' + ed.title.replace(" \u2013 ", " \u2013<br />") + "</h3>" +
                   '<div class="exo-thesis">' + ed.thesis + "</div>" +
                   '<p class="exo-desc">' + ed.desc + "</p>" +
-                  '<div class="exo-days"><div><b>Wednesday 2 June</b>' + ed.day1 + "</div><div><b>Thursday 3 June</b>" + ed.day2 + "</div></div>" +
                 "</div>" +
                 "<div>" +
                   '<div class="exo-metrics">' + metrics + "</div>" +
@@ -2376,17 +2388,7 @@
       /* ----------------------------------------------------------------------
          5. INTERACTIVE BINDINGS & ENQUIRY FORM
          ---------------------------------------------------------------------- */
-      function openEnquiryForm(typeLabel) {
-        var formWrap = document.getElementById("collapsibleForm");
-        var enqInput = document.getElementById("enqType");
-        formWrap.classList.add("open");
-        if (typeLabel) {
-          enqInput.value = typeLabel;
-        }
-        document.querySelectorAll(".dock-btn").forEach(function (btn) {
-          btn.classList.toggle("active", btn.getAttribute("data-enquiry") === typeLabel);
-        });
-      }
+      function openEnquiryForm() { /* HubSpot form is always visible */ }
 
       function initBindings() {
         // Edition Tabs
@@ -2401,43 +2403,6 @@
             renderEdition(tab.getAttribute("data-edition"));
           });
         });
-
-
-        // Dock Quick-Select Buttons
-        document.querySelectorAll(".dock-btn").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            openEnquiryForm(btn.getAttribute("data-enquiry"));
-          });
-        });
-
-        // Form Submission (No alert())
-        var form = document.getElementById("enquiryForm");
-        var status = document.getElementById("formStatus");
-        form.addEventListener("submit", function (e) {
-          e.preventDefault();
-          var name = document.getElementById("fullName").value.trim();
-          var title = document.getElementById("jobTitle").value.trim();
-          var org = document.getElementById("organisation").value.trim();
-          var email = document.getElementById("workEmail").value.trim();
-          var type = document.getElementById("enqType").value;
-
-          if (!name || !title || !org || !email || email.indexOf("@") === -1) {
-            status.style.borderColor = "#F15928";
-            status.style.background = "rgba(241, 89, 40, 0.16)";
-            status.innerHTML = "<strong>Please complete all required fields:</strong> Name, Job Title, Organisation, and a valid Work Email.";
-            status.classList.add("visible");
-            return;
-          }
-
-          status.style.borderColor = "#33B1BD";
-          status.style.background = "rgba(0, 158, 173, 0.18)";
-          status.innerHTML =
-            "<strong>Thank you, " + name + ".</strong> Your <em>" + type + "</em> (" + org +
-            ") has been received by the Trescon World AI Show: UAE team. We will contact <strong>" + email + "</strong> shortly.";
-          status.classList.add("visible");
-          form.reset();
-        });
-
         // Smooth Scroll + Optional Form Open / Edition Switch
         document.addEventListener("click", function (e) {
           var link = e.target.closest("[data-scroll]");
@@ -2460,40 +2425,9 @@
 
           var openFormLabel = link.getAttribute("data-open-form");
           if (openFormLabel) {
-            openEnquiryForm(openFormLabel);
-            if (openFormLabel.indexOf("Download Event Report") === 0) {
-              document.getElementById("message").value = openFormLabel;
-            }
-          }
-
-          var drawer = document.getElementById("mobileDrawer");
-          if (drawer.classList.contains("open")) {
-            drawer.classList.remove("open");
-            document.getElementById("hamburgerIcon").className = "fa fa-bars";
-            document.getElementById("hamburgerBtn").setAttribute("aria-expanded", "false");
-          }
-
+            openEnquiryForm(openFormLabel);          }
           var offsetTop = target.getBoundingClientRect().top + window.pageYOffset - 85;
           window.scrollTo({ top: offsetTop, behavior: "smooth" });
-        });
-
-        // Mobile Drawer Toggle
-        var hamBtn = document.getElementById("hamburgerBtn");
-        var drawer = document.getElementById("mobileDrawer");
-        var hamIcon = document.getElementById("hamburgerIcon");
-
-        hamBtn.addEventListener("click", function () {
-          var open = drawer.classList.toggle("open");
-          hamIcon.className = open ? "fa fa-times" : "fa fa-bars";
-          hamBtn.setAttribute("aria-expanded", String(open));
-        });
-
-        document.addEventListener("click", function (e) {
-          if (drawer.classList.contains("open") && !e.target.closest("#navbar-top")) {
-            drawer.classList.remove("open");
-            hamIcon.className = "fa fa-bars";
-            hamBtn.setAttribute("aria-expanded", "false");
-          }
         });
 
         // Scroll Progress, Active Nav & Scroll-to-Top
@@ -2523,10 +2457,52 @@
         });
       }
 
+      function initCounters() {
+        var els = document.querySelectorAll(".stat-val, .exo-metric-val, .org-metric-card b");
+        if (!els.length || !("IntersectionObserver" in window)) return;
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        function render(el, parts, e) {
+          el.textContent = parts.map(function (s, i) {
+            if (i % 2 === 0) return s;
+            var v = Math.round(parseFloat(s.replace(/,/g, "")) * e);
+            return s.indexOf(",") > -1 ? v.toLocaleString("en-US") : String(v);
+          }).join("");
+        }
+
+        function run(el) {
+          var final = el.getAttribute("data-final");
+          var parts = final.split(/(\d[\d,]*(?:\.\d+)?)/);
+          var start = null;
+          function frame(ts) {
+            if (!start) start = ts;
+            var p = Math.min((ts - start) / 1600, 1);
+            render(el, parts, 1 - Math.pow(1 - p, 3));
+            if (p < 1) requestAnimationFrame(frame);
+            else el.textContent = final;
+          }
+          requestAnimationFrame(frame);
+        }
+
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (x) {
+            if (x.isIntersecting) { io.unobserve(x.target); run(x.target); }
+          });
+        }, { threshold: 0.4 });
+
+        els.forEach(function (el) {
+          var final = el.textContent.trim();
+          if (!/\d/.test(final)) return;
+          el.setAttribute("data-final", final);
+          render(el, final.split(/(\d[\d,]*(?:\.\d+)?)/), 0);
+          io.observe(el);
+        });
+      }
       // Boot
       renderEdition();
       renderPillars();
       initBindings();
+      initCounters();
     })();
   </script>
 </body>
