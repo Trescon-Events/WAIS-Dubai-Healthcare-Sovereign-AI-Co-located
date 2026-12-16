@@ -10,3 +10,6 @@ Last updated: 2026-12-16.
 ## Next steps
 - Align with WAIS series styling/structure (header, footer, GTM `GTM-TXVM3FKK`, HubSpot forms portal `2953901`) as edits are requested.
 - Add a real og:image and favicon.
+
+## Deploy
+- GitHub Pages via Actions (`.github/workflows/pages.yml`): push to `main` publishes. Set Settings > Pages > Source = GitHub Actions. Asset paths are relative (`assets/...`) for the project-site URL.

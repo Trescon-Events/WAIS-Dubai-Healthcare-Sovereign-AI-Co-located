@@ -12,3 +12,4 @@
 - Keep any local asset inside `assets/` and reference it root-relative (`/assets/...`). og:image must be an absolute URL.
 - Preview: open `index.html` or run `npx serve .`.
 - Commit small; update `HANDOFF.md` when you change what is live.
+
