@@ -1780,6 +1780,20 @@
     @media (max-width: 991px) { .footer-main { grid-template-columns: 1fr 1fr; gap: 32px; } .footer-brand { grid-column: 1 / -1; } }
     @media (max-width: 575px) { .footer-main { grid-template-columns: 1fr; } .footer-bottom-bar { flex-direction: column; } }    #editions .exo-head { justify-content: center; text-align: center; }
     #editions .exo-head .section-title { text-align: center; }
+    .footer-main { grid-template-columns: 1fr; padding-bottom: 32px; }
+    .footer-contact-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0 18px; border-top: 1px solid rgba(255, 255, 255, 0.25); }
+    .footer-contact-mail { font-size: 13px; color: #99C3E3; }
+    .footer-contact-mail:hover { color: #33B1BD; }
+    .footer-contact-mail i { margin-right: 6px; color: #33B1BD; }
+    .footer-contact-row .footer-social-links { gap: 8px; }
+    .footer-contact-row .footer-social-btn { width: 30px; height: 30px; font-size: 13px; }
+    .footer-bottom-bar { border-top: 0; padding-top: 0; }
+    .footer-main { padding-bottom: 24px; }    .footer-main { grid-template-columns: 1fr auto; align-items: center; gap: 32px; }
+    .footer-contact { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+    .footer-contact .footer-social-links { gap: 8px; }
+    .footer-contact .footer-social-btn { width: 30px; height: 30px; font-size: 13px; }
+    .footer-bottom-bar { border-top: 1px solid rgba(255, 255, 255, 0.25); padding-top: 22px; }
+    @media (max-width: 767px) { .footer-main { grid-template-columns: 1fr; } .footer-contact { align-items: flex-start; } }    .logo-img.footer-logo { height: 80px; width: auto; max-width: 100%; }
     .logo-img { display: block; height: auto; max-width: 100%; }
     .logo-nav { height: 50px; width: auto; }
 
@@ -2005,45 +2019,14 @@
           <p class="footer-brand-desc">
             The world's longest-running AI conference series, uniting 52,000+ C-level decision-makers, government leaders, and technology pioneers across 48 global editions.
           </p>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:wais@tresconglobal.com" class="footer-contact-mail"><i class="fa fa-envelope-o"></i> wais@tresconglobal.com</a>
           <ul class="footer-social-links">
             <li><a href="https://twitter.com/WorldAIShow" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Twitter / X" aria-label="Twitter / X"><i class="fa fa-twitter"></i></a></li>
             <li><a href="https://www.linkedin.com/showcase/world-ai-show/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="LinkedIn" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></li>
             <li><a href="https://www.youtube.com/channel/UCrJB-EsWzCNPk34FO_N8Qew/videos" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="YouTube" aria-label="YouTube"><i class="fa fa-youtube"></i></a></li>
             <li><a href="https://t.me/worldaishow" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Telegram" aria-label="Telegram"><i class="fa fa-telegram"></i></a></li>
-          </ul>
-        </div>
-
-        <!-- Editions Column -->
-        <div class="footer-col">
-          <div class="footer-col-title">Editions</div>
-          <ul class="footer-links-list">
-            <li><a href="https://worldaishow.com/philippines/" target="_blank" rel="noopener noreferrer">Philippines Edition</a></li>
-            <li><a href="https://worldaishow.com/indonesia/" target="_blank" rel="noopener noreferrer">Indonesia Edition</a></li>
-            <li><a href="https://worldaishow.com/malaysia/" target="_blank" rel="noopener noreferrer">Malaysia Edition</a></li>
-            <li><a href="https://tresconglobal.com" target="_blank" rel="noopener noreferrer">Trescon Global Events</a></li>
-          </ul>
-        </div>
-
-        <!-- Navigation Column -->
-        <div class="footer-col">
-          <div class="footer-col-title">Quick Links</div>
-          <ul class="footer-links-list">
-            <li><a href="#about" data-scroll="about">Series Impact</a></li>
-            <li><a href="#editions" data-scroll="editions">Happenings</a></li>
-            <li><a href="#why-sponsor" data-scroll="why-sponsor">Why Sponsor</a></li>
-          </ul>
-        </div>
-
-        <!-- Organizer Column -->
-        <div class="footer-col">
-          <div class="footer-col-title">Organizer</div>
-          <ul class="footer-links-list">
-            <li><a href="https://tresconglobal.com/" target="_blank" rel="noopener noreferrer">About Trescon</a></li>
-            <li><a href="https://worldaishow.com/blogs/" target="_blank" rel="noopener noreferrer">News</a></li>
-            <li><a href="mailto:wais@tresconglobal.com">wais@tresconglobal.com</a></li>
-            <li><a href="https://tresconglobal.com/cookie-policy/" target="_blank" rel="noopener noreferrer">Cookie Policy</a></li>
-            <li><a href="https://tresconglobal.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
-            <li><a href="https://tresconglobal.com/general-terms-conditions/" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a></li>
           </ul>
         </div>
       </div>
